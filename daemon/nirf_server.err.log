@@ -1,0 +1,1076 @@
+Error creating table: error: database "nirf" does not exist
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 90,
+  severity: 'FATAL',
+  code: '3D000',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'postinit.c',
+  line: '1016',
+  routine: 'InitPostgres'
+}
+Database connection failed: error: database "nirf" does not exist
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 90,
+  severity: 'FATAL',
+  code: '3D000',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'postinit.c',
+  line: '1016',
+  routine: 'InitPostgres'
+}
+TypeError: C:\Users\ucc\Documents\nirf-localSetup\views\index.ejs:87
+    85|     </p>
+    86|     <p>
+ >> 87|       <%= locals.query.message %>
+    88|     </p>
+    89| 
+    90|     <h1 class="page-title">IGU Student Data</h1>
+
+Cannot read properties of undefined (reading 'message')
+    at eval ("C:\\Users\\ucc\\Documents\\nirf-localSetup\\views\\index.ejs":15:39)
+    at index (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at tryHandleCache (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:254:42)
+    at ejs.renderFile [as engine] (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:447:12)
+    at View.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\view.js:139:8)
+    at tryRender (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:627:10)
+    at app.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:574:3)
+    at ServerResponse.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\response.js:923:7)
+    at C:\Users\ucc\Documents\nirf-localSetup\index.js:46:7
+    at Layer.handleRequest (C:\Users\ucc\Documents\nirf-localSetup\node_modules\router\lib\layer.js:152:17)
+TypeError: C:\Users\ucc\Documents\nirf-localSetup\views\index.ejs:87
+    85|     </p>
+    86|     <p>
+ >> 87|       <%= locals.query.message %>
+    88|     </p>
+    89| 
+    90|     <h1 class="page-title">IGU Student Data</h1>
+
+Cannot read properties of undefined (reading 'message')
+    at eval ("C:\\Users\\ucc\\Documents\\nirf-localSetup\\views\\index.ejs":15:39)
+    at index (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at tryHandleCache (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:254:42)
+    at ejs.renderFile [as engine] (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:447:12)
+    at View.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\view.js:139:8)
+    at tryRender (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:627:10)
+    at app.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:574:3)
+    at ServerResponse.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\response.js:923:7)
+    at C:\Users\ucc\Documents\nirf-localSetup\index.js:46:7
+    at Layer.handleRequest (C:\Users\ucc\Documents\nirf-localSetup\node_modules\router\lib\layer.js:152:17)
+TypeError: C:\Users\ucc\Documents\nirf-localSetup\views\index.ejs:87
+    85|     </p>
+    86|     <p>
+ >> 87|       <%= locals.query.message || "" %>
+    88|     </p>
+    89| 
+    90|     <h1 class="page-title">IGU Student Data</h1>
+
+Cannot read properties of undefined (reading 'message')
+    at eval ("C:\\Users\\ucc\\Documents\\nirf-localSetup\\views\\index.ejs":15:39)
+    at index (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at tryHandleCache (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:254:42)
+    at ejs.renderFile [as engine] (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:447:12)
+    at View.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\view.js:139:8)
+    at tryRender (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:627:10)
+    at app.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:574:3)
+    at ServerResponse.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\response.js:923:7)
+    at C:\Users\ucc\Documents\nirf-localSetup\index.js:46:7
+    at Layer.handleRequest (C:\Users\ucc\Documents\nirf-localSetup\node_modules\router\lib\layer.js:152:17)
+TypeError: C:\Users\ucc\Documents\nirf-localSetup\views\index.ejs:87
+    85|     </p>
+    86|     <p>
+ >> 87|       <%= locals.query.message || "" %>
+    88|     </p>
+    89| 
+    90|     <h1 class="page-title">IGU Student Data</h1>
+
+Cannot read properties of undefined (reading 'message')
+    at eval ("C:\\Users\\ucc\\Documents\\nirf-localSetup\\views\\index.ejs":15:39)
+    at index (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:643:23)
+    at tryHandleCache (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:254:42)
+    at ejs.renderFile [as engine] (C:\Users\ucc\Documents\nirf-localSetup\node_modules\ejs\lib\cjs\ejs.js:447:12)
+    at View.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\view.js:139:8)
+    at tryRender (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:627:10)
+    at app.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\application.js:574:3)
+    at ServerResponse.render (C:\Users\ucc\Documents\nirf-localSetup\node_modules\express\lib\response.js:923:7)
+    at C:\Users\ucc\Documents\nirf-localSetup\index.js:46:7
+    at Layer.handleRequest (C:\Users\ucc\Documents\nirf-localSetup\node_modules\router\lib\layer.js:152:17)
+Error executing dev query: error: column "test" does not exist
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 104,
+  severity: 'ERROR',
+  code: '42703',
+  detail: undefined,
+  hint: undefined,
+  position: '40',
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'parse_relation.c',
+  line: '3827',
+  routine: 'errorMissingColumn'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating user table: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating user table: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Error creating user table: Error: read ECONNRESET
+    at TCP.onStreamRead (node:internal/stream_base_commons:216:20) {
+  errno: -4077,
+  code: 'ECONNRESET',
+  syscall: 'read'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Database connection failed: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}
+Error creating user table: error: the database system is starting up
+    at parseErrorMessage (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:305:11)
+    at Parser.handlePacket (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:143:27)
+    at Parser.parse (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\parser.js:37:38)
+    at Socket.<anonymous> (C:\Users\ucc\Documents\nirf-localSetup\node_modules\pg-protocol\dist\index.js:11:42)
+    at Socket.emit (node:events:508:20)
+    at addChunk (node:internal/streams/readable:564:12)
+    at readableAddChunkPushByteMode (node:internal/streams/readable:515:3)
+    at Readable.push (node:internal/streams/readable:395:5)
+    at TCP.onStreamRead (node:internal/stream_base_commons:189:23) {
+  length: 105,
+  severity: 'FATAL',
+  code: '57P03',
+  detail: undefined,
+  hint: undefined,
+  position: undefined,
+  internalPosition: undefined,
+  internalQuery: undefined,
+  where: undefined,
+  schema: undefined,
+  table: undefined,
+  column: undefined,
+  dataType: undefined,
+  constraint: undefined,
+  file: 'backend_startup.c',
+  line: '309',
+  routine: 'BackendInitialize'
+}

@@ -1,0 +1,284 @@
+2026-02-20 10:23:54 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-20 10:23:54 - Started 21296
+2026-02-20 10:26:52 - Stopping nirf_server.exe
+2026-02-20 10:26:52 - ProcessKill 21296
+2026-02-20 10:26:52 - Found child process: 3748 Name: conhost.exe
+2026-02-20 10:26:52 - Found child process: 21368 Name: node.exe
+2026-02-20 10:26:52 - Stopping process 3748
+2026-02-20 10:26:52 - Send SIGINT 3748
+2026-02-20 10:26:52 - SIGINT to 3748 failed - Killing as fallback
+2026-02-20 10:26:52 - Stopping process 21368
+2026-02-20 10:26:52 - Send SIGINT 21368
+2026-02-20 10:26:52 - SIGINT to 21368 failed - Killing as fallback
+2026-02-20 10:26:52 - Stopping process 21296
+2026-02-20 10:26:52 - Send SIGINT 21296
+2026-02-20 10:26:52 - SIGINT to 21296 failed - Killing as fallback
+2026-02-20 10:26:52 - Finished nirf_server.exe
+2026-02-20 10:26:54 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-20 10:26:54 - Started 5844
+2026-02-20 10:34:19 - Stopping nirf_server.exe
+2026-02-20 10:34:19 - ProcessKill 5844
+2026-02-20 10:34:19 - Found child process: 13704 Name: conhost.exe
+2026-02-20 10:34:19 - Found child process: 20640 Name: node.exe
+2026-02-20 10:34:20 - Stopping process 13704
+2026-02-20 10:34:20 - Send SIGINT 13704
+2026-02-20 10:34:20 - SIGINT to 13704 failed - Killing as fallback
+2026-02-20 10:34:20 - Stopping process 20640
+2026-02-20 10:34:20 - Send SIGINT 20640
+2026-02-20 10:34:20 - SIGINT to 20640 failed - Killing as fallback
+2026-02-20 10:34:20 - Stopping process 5844
+2026-02-20 10:34:20 - Send SIGINT 5844
+2026-02-20 10:34:20 - SIGINT to 5844 failed - Killing as fallback
+2026-02-20 10:34:20 - Finished nirf_server.exe
+2026-02-20 10:34:21 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-20 10:34:21 - Started 13288
+2026-02-24 10:41:06 - Stopping nirf_server.exe
+2026-02-24 10:41:06 - ProcessKill 13288
+2026-02-24 10:41:06 - Found child process: 15204 Name: conhost.exe
+2026-02-24 10:41:06 - Found child process: 3976 Name: node.exe
+2026-02-24 10:41:07 - Stopping process 15204
+2026-02-24 10:41:07 - Send SIGINT 15204
+2026-02-24 10:41:07 - SIGINT to 15204 failed - Killing as fallback
+2026-02-24 10:41:07 - Stopping process 3976
+2026-02-24 10:41:07 - Send SIGINT 3976
+2026-02-24 10:41:07 - SIGINT to 3976 failed - Killing as fallback
+2026-02-24 10:41:07 - Stopping process 13288
+2026-02-24 10:41:07 - Send SIGINT 13288
+2026-02-24 10:41:07 - SIGINT to 13288 failed - Killing as fallback
+2026-02-24 10:41:07 - Finished nirf_server.exe
+2026-02-24 10:41:12 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-24 10:41:12 - Started 6016
+2026-02-24 10:44:22 - Stopping nirf_server.exe
+2026-02-24 10:44:22 - ProcessKill 6016
+2026-02-24 10:44:22 - Found child process: 20768 Name: conhost.exe
+2026-02-24 10:44:22 - Found child process: 3844 Name: node.exe
+2026-02-24 10:44:22 - Stopping process 20768
+2026-02-24 10:44:22 - Send SIGINT 20768
+2026-02-24 10:44:22 - SIGINT to 20768 failed - Killing as fallback
+2026-02-24 10:44:22 - Stopping process 3844
+2026-02-24 10:44:22 - Send SIGINT 3844
+2026-02-24 10:44:22 - SIGINT to 3844 failed - Killing as fallback
+2026-02-24 10:44:22 - Stopping process 6016
+2026-02-24 10:44:22 - Send SIGINT 6016
+2026-02-24 10:44:22 - SIGINT to 6016 failed - Killing as fallback
+2026-02-24 10:44:22 - Finished nirf_server.exe
+2026-02-24 10:44:24 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-02-24 10:44:24 - Started 13752
+2026-03-10 14:20:57 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-03-10 14:20:57 - Started 9764
+2026-03-30 14:36:50 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-03-30 14:36:50 - Started 8720
+2026-04-01 12:27:36 - Stopping nirf_server.exe
+2026-04-01 12:27:36 - ProcessKill 8720
+2026-04-01 12:27:36 - Found child process: 8952 Name: conhost.exe
+2026-04-01 12:27:36 - Found child process: 10544 Name: node.exe
+2026-04-01 12:27:36 - Stopping process 8952
+2026-04-01 12:27:36 - Send SIGINT 8952
+2026-04-01 12:27:36 - SIGINT to 8952 failed - Killing as fallback
+2026-04-01 12:27:36 - Stopping process 10544
+2026-04-01 12:27:36 - Send SIGINT 10544
+2026-04-01 12:27:36 - SIGINT to 10544 failed - Killing as fallback
+2026-04-01 12:27:36 - Stopping process 8720
+2026-04-01 12:27:36 - Send SIGINT 8720
+2026-04-01 12:27:36 - SIGINT to 8720 failed - Killing as fallback
+2026-04-01 12:27:36 - Finished nirf_server.exe
+2026-04-01 12:27:37 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-01 12:27:37 - Started 14112
+2026-04-01 16:47:17 - Stopping nirf_server.exe
+2026-04-01 16:47:17 - ProcessKill 14112
+2026-04-01 16:47:17 - Found child process: 12828 Name: conhost.exe
+2026-04-01 16:47:17 - Found child process: 9848 Name: node.exe
+2026-04-01 16:47:17 - Stopping process 12828
+2026-04-01 16:47:17 - Send SIGINT 12828
+2026-04-01 16:47:17 - SIGINT to 12828 failed - Killing as fallback
+2026-04-01 16:47:17 - Stopping process 9848
+2026-04-01 16:47:17 - Send SIGINT 9848
+2026-04-01 16:47:17 - SIGINT to 9848 failed - Killing as fallback
+2026-04-01 16:47:17 - Stopping process 14112
+2026-04-01 16:47:17 - Send SIGINT 14112
+2026-04-01 16:47:17 - SIGINT to 14112 failed - Killing as fallback
+2026-04-01 16:47:17 - Finished nirf_server.exe
+2026-04-01 16:48:35 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-01 16:48:35 - Started 22084
+2026-04-13 17:31:36 - Stopping nirf_server.exe
+2026-04-13 17:31:36 - ProcessKill 22084
+2026-04-13 17:31:36 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-13 17:33:17 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-13 17:33:17 - Started 7840
+2026-04-13 17:34:50 - Stopping nirf_server.exe
+2026-04-13 17:34:50 - ProcessKill 7840
+2026-04-13 17:34:50 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-13 17:35:35 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-13 17:35:35 - Started 7356
+2026-04-13 20:04:21 - Stopping nirf_server.exe
+2026-04-13 20:04:21 - ProcessKill 7356
+2026-04-13 20:04:21 - Shutdown exception
+Message:A system shutdown is in progress.
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-13 20:09:49 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-13 20:09:49 - Started 7180
+2026-04-15 00:09:44 - Stopping nirf_server.exe
+2026-04-15 00:09:44 - ProcessKill 7180
+2026-04-15 00:09:44 - Shutdown exception
+Message:A system shutdown is in progress.
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-15 00:11:06 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-15 00:11:06 - Started 8764
+2026-04-15 00:12:44 - Stopping nirf_server.exe
+2026-04-15 00:12:44 - ProcessKill 8764
+2026-04-15 00:12:44 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-15 00:13:19 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-15 00:13:19 - Started 8240
+2026-04-15 00:13:54 - Stopping nirf_server.exe
+2026-04-15 00:13:54 - ProcessKill 8240
+2026-04-15 00:13:54 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-15 00:14:48 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-15 00:14:48 - Started 8316
+2026-04-15 09:31:50 - Stopping nirf_server.exe
+2026-04-15 09:31:50 - ProcessKill 8316
+2026-04-15 09:31:50 - Shutdown exception
+Message:A system shutdown is in progress.
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-04-15 09:32:26 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-15 09:32:26 - Started 8920
+2026-04-21 16:49:03 - Stopping nirf_server.exe
+2026-04-21 16:49:03 - ProcessKill 8920
+2026-04-21 16:49:03 - Found child process: 9000 Name: conhost.exe
+2026-04-21 16:49:03 - Found child process: 9624 Name: node.exe
+2026-04-21 16:49:03 - Stopping process 9000
+2026-04-21 16:49:03 - Send SIGINT 9000
+2026-04-21 16:49:03 - SIGINT to 9000 failed - Killing as fallback
+2026-04-21 16:49:03 - Stopping process 9624
+2026-04-21 16:49:03 - Send SIGINT 9624
+2026-04-21 16:49:03 - SIGINT to 9624 failed - Killing as fallback
+2026-04-21 16:49:03 - Stopping process 8920
+2026-04-21 16:49:03 - Send SIGINT 8920
+2026-04-21 16:49:03 - SIGINT to 8920 failed - Killing as fallback
+2026-04-21 16:49:03 - Finished nirf_server.exe
+2026-04-21 16:50:51 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-04-21 16:50:51 - Started 20780
+2026-05-07 16:53:34 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-07 16:53:34 - Started 10300
+2026-05-12 15:06:45 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-12 15:06:45 - Started 8316
+2026-05-25 10:31:51 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-25 10:31:51 - Started 10148
+2026-05-26 16:57:56 - Stopping nirf_server.exe
+2026-05-26 16:57:56 - ProcessKill 10148
+2026-05-26 16:57:57 - Shutdown exception
+Message:A system shutdown is in progress.
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-05-26 16:59:16 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-26 16:59:16 - Started 10148
+2026-05-26 17:00:44 - Stopping nirf_server.exe
+2026-05-26 17:00:44 - ProcessKill 10148
+2026-05-26 17:00:44 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-05-26 17:01:27 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-26 17:01:28 - Started 1300
+2026-05-26 17:02:03 - Stopping nirf_server.exe
+2026-05-26 17:02:03 - ProcessKill 1300
+2026-05-26 17:02:03 - Shutdown exception
+Message:Class not registered
+
+Stacktrace:   at System.Runtime.InteropServices.Marshal.ThrowExceptionForHRInternal(Int32 errorCode, IntPtr errorInfo)
+   at System.Management.ManagementScope.InitializeGuts(Object o)
+   at System.Management.ManagementScope.Initialize()
+   at System.Management.ManagementObjectSearcher.Initialize()
+   at System.Management.ManagementObjectSearcher.Get()
+   at winsw.WrapperService.GetChildPids(Int32 pid)
+   at winsw.WrapperService.StopProcessAndChildren(Int32 pid)
+   at winsw.WrapperService.StopIt()
+   at winsw.WrapperService.OnShutdown()
+2026-05-26 17:02:44 - Starting C:\nvm4w\nodejs\node.exe  --max-old-space-size=4096 --optimize_for_size C:\Users\ucc\Documents\nirf-localSetup\node_modules\node-windows\lib\wrapper.js --file C:\Users\ucc\Documents\nirf-localSetup\index.js --scriptoptions= --log "NIRF_Server wrapper" --grow 0.25 --wait 5 --maxrestarts 5 --abortonerror n --stopparentfirst undefined --maxretries 10
+2026-05-26 17:02:45 - Started 9328

@@ -1,0 +1,1719 @@
+[dotenv@17.3.1] injecting env (1) from .env -- tip: 🔐 encrypt with Dotenvx: https://dotenvx.com
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (1) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'nirf_form_data' ensured to exist.
+[dotenv@17.3.1] injecting env (1) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'nirf_form_data' ensured to exist.
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+📥 Received Form Data: [
+  '2022-2023', 'Dept.of_Biotechnology', '0',
+  '0',         '100',                   '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',
+  ... 25 more items
+]
+✅ Database operation successful. Rows affected: 1
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-20T05:07:04.697Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 0,
+  ug3_female_students: 0,
+  ug3_total_students: 100,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_CSE' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_CSE' }
+📥 Received Form Data: [
+  '2023-2024', 'Dept.of_CSE', '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  '0',         '0',           '0', '0', '0',
+  ... 25 more items
+]
+✅ Database operation successful. Rows affected: 1
+📥 Received PreView Request: { year: '2023-2024', department: 'Dept.of_CSE' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-20T05:23:53.309Z,
+  year: '2023-2024',
+  department: 'Dept.of_CSE',
+  ug3_male_students: 0,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_CSE' }
+[dotenv@17.3.1] injecting env (7) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'users' ensured to exist.
+✅ Table 'nirf_form_data' ensured to exist.
+📥 Received Login Request: { username: 'ucc' }
+✅ Login successful for user: ucc
+👤 User session found: { name: 'ucc', role: 'admin' }
+👤 User session found: { name: 'ucc', role: 'admin' }
+👤 User session found: { name: 'ucc', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'nirf_form_data' ensured to exist.
+✅ Table 'users' ensured to exist.
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'ucc' }
+❌ Invalid credentials for user: ucc
+📥 Received Login Request: { username: 'ankit' }
+❌ Invalid credentials for user: ankit
+📥 Received Login Request: { username: 'yash' }
+❌ Invalid credentials for user: yash
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Registration Request: { username: 'test' }
+✅ Registration successful for user: test
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'ucc' }
+❌ Invalid credentials for user: ucc
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Edit Password Request: { username: 'dev' }
+✅ Password updated successfully for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'ucc' }
+❌ Invalid credentials for user: ucc
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_CSE' }
+📥 Received Dev Query: delete from public.auth where username=test
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_CSE' }
+📥 Received Dev Query: delete from public.auth where username='test';
+✅ Dev query executed successfully.
+📥 Received Login Request: { username: 'ucc' }
+❌ Invalid credentials for user: ucc
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+📥 Received Form Data: [
+  '2022-2023', 'Dept.of_Biotechnology', '100',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',
+  ... 25 more items
+]
+✅ Existing record deleted successfully.
+✅ Database operation successful. Rows affected: 1
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-24T05:42:58.960Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 100,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-24T05:42:58.960Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 100,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-24T05:42:58.960Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 100,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-24T05:42:58.960Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 100,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-24T05:42:58.960Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 100,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+❌ Invalid credentials for user: test
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Registration Request: { username: 'ucc' }
+✅ Registration successful for user: ucc
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Registration Request: { username: 'test' }
+✅ Registration successful for user: test
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'ucc' }
+✅ Login successful for user: ucc
+👤 User session found: { name: 'ucc', role: 'admin' }
+📥 Received Registration Request: { username: 'btech' }
+✅ Registration successful for user: btech
+👤 User session found: { name: 'ucc', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'btech' }
+✅ Login successful for user: btech
+👤 User session found: { name: 'btech', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'ucc' }
+✅ Login successful for user: ucc
+👤 User session found: { name: 'ucc', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Edit Password Request: { username: 'dev' }
+✅ Password updated successfully for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_CSE' }
+📥 Received Login Request: { username: 'ucc' }
+✅ Login successful for user: ucc
+👤 User session found: { name: 'ucc', role: 'admin' }
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  suppress all logs with { quiet: true }
+🚀 Server running on http://localhost:3001
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Edit Password Request: { username: 'dev' }
+❌ Invalid old password for user: dev
+📥 Received Edit Password Request: { username: 'dev' }
+✅ Password updated successfully for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_mathematics' }
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+🚀 Server running on http://localhost:3001
+✅ Table 'auth' ensured to exist.
+✅ Table 'nirf_form_data' ensured to exist.
+✅ Connected to PostgreSQL database
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚡️ secrets for agents: https://dotenvx.com/as2
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'auth' ensured to exist.
+✅ Table 'nirf_form_data' ensured to exist.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'admin' }
+❌ Invalid credentials for user: admin
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'dev' }
+❌ Invalid credentials for user: dev
+📥 Received Login Request: { username: 'admin' }
+❌ Invalid credentials for user: admin
+📥 Received Login Request: { username: 'admin' }
+❌ Invalid credentials for user: admin
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Edit Password Request: { username: 'dev' }
+✅ Password updated successfully for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_Geography' }
+📥 Received Preview Request: { year: '2026-2027', department: 'Dept.of_Zoology' }
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received PreView Request: { year: '2023-2024', department: 'Dept.of_CSE' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-02-20T05:23:53.309Z,
+  year: '2023-2024',
+  department: 'Dept.of_CSE',
+  ug3_male_students: 0,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received PreView Request: { year: '2025-2026', department: 'Dept.of_management' }
+📥 Received Preview Request: { year: '2026-2027', department: 'Dept.of_CSE' }
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received PreView Request: { year: '2026-2027', department: 'Dept.of_CSE' }
+📥 Received PreView Request: { year: '2026-2027', department: 'Dept.of_CSE' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_Botany' }
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'admin' }
+❌ Invalid credentials for user: admin
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Registration Request: { username: 'admin' }
+✅ Registration successful for user: admin
+👤 User session found: { name: 'dev', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Login Request: { username: 'admin' }
+❌ Invalid credentials for user: admin
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_Economics' }
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_management' }
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  enable debug logging with { debug: true }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'nirf_form_data' ensured to exist.
+✅ Table 'auth' ensured to exist.
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  override existing env vars with { override: true }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🤖 agentic secret storage: https://dotenvx.com/as2
+🚀 Server running on http://localhost:3001
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_Hindi' }
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_mathematics' }
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'test' }
+✅ Login successful for user: test
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+👤 User session found: { name: 'test', role: 'user' }
+✅ User logged out successfully.
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  specify custom .env file path with { path: '/custom/path/.env' }
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'auth' ensured to exist.
+✅ Table 'nirf_form_data' ensured to exist.
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+✅ User logged out successfully.
+📥 Received Login Request: { username: 'dev' }
+✅ Login successful for user: dev
+👤 User session found: { name: 'dev', role: 'admin' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_mathematics' }
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🛠️  run anywhere with `dotenvx run -- yourcommand`
+🚀 Server running on http://localhost:3001
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Preview Request: { year: '2023-2024', department: 'Dept.of_Law' }
+👤 User session found: { name: 'admin', role: 'admin' }
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+👤 User session found: { name: 'admin', role: 'admin' }
+📥 Received Preview Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+📥 Received Form Data: [
+  '2022-2023', 'Dept.of_Biotechnology', '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',         '0',                     '0',
+  '0',
+  ... 25 more items
+]
+✅ Existing record deleted successfully.
+✅ Database operation successful. Rows affected: 1
+📥 Received PreView Request: { year: '2022-2023', department: 'Dept.of_Biotechnology' }
+✅ Data fetched for view: {
+  submission_timestamp: 2026-05-08T09:25:12.136Z,
+  year: '2022-2023',
+  department: 'Dept.of_Biotechnology',
+  ug3_male_students: 0,
+  ug3_female_students: 0,
+  ug3_total_students: 0,
+  ug3_within_state: 0,
+  ug3_outside_state: 0,
+  ug3_outside_country: 0,
+  ug3_economically_backward: 0,
+  ug3_socially_challenged: 0,
+  ug3_scholarship_government: 0,
+  ug3_scolarship_institution: 0,
+  ug3_scholarship_private: 0,
+  ug3_noscholarship: 0,
+  ug4_male_students: 0,
+  ug4_female_students: 0,
+  ug4_total_students: 0,
+  ug4_within_state: 0,
+  ug4_outside_state: 0,
+  ug4_outside_country: 0,
+  ug4_economically_backward: 0,
+  ug4_socially_challenged: 0,
+  ug4_scholarship_government: 0,
+  ug4_scolarship_institution: 0,
+  ug4_scholarship_private: 0,
+  ug4_noscholarship: 0,
+  pg2_male_students: 0,
+  pg2_female_students: 0,
+  pg2_total_students: 0,
+  pg2_within_state: 0,
+  pg2_outside_state: 0,
+  pg2_outside_country: 0,
+  pg2_economically_backward: 0,
+  pg2_socially_challenged: 0,
+  pg2_scholarship_government: 0,
+  pg2_scolarship_institution: 0,
+  pg2_scholarship_private: 0,
+  pg2_noscholarship: 0,
+  pg3_male_students: 0,
+  pg3_female_students: 0,
+  pg3_total_students: 0,
+  pg3_within_state: 0,
+  pg3_outside_state: 0,
+  pg3_outside_country: 0,
+  pg3_economically_backward: 0,
+  pg3_socially_challenged: 0,
+  pg3_scholarship_government: 0,
+  pg3_scolarship_institution: 0,
+  pg3_scholarship_private: 0,
+  pg3_noscholarship: 0,
+  pg5_male_students: 0,
+  pg5_female_students: 0,
+  pg5_total_students: 0,
+  pg5_within_state: 0,
+  pg5_outside_state: 0,
+  pg5_outside_country: 0,
+  pg5_economically_backward: 0,
+  pg5_socially_challenged: 0,
+  pg5_scholarship_government: 0,
+  pg5_scolarship_institution: 0,
+  pg5_scholarship_private: 0,
+  pg5_noscholarship: 0,
+  any_other_male_students: 0,
+  any_other_female_students: 0,
+  any_other_total_students: 0,
+  any_other_within_state: 0,
+  any_other_outside_state: 0,
+  any_other_outside_country: 0,
+  any_other_economically_backward: 0,
+  any_other_socially_challenged: 0,
+  any_other_scholarship_government: 0,
+  any_other_scolarship_institution: 0,
+  any_other_scholarship_private: 0,
+  any_other_noscholarship: 0,
+  ug3_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug3_2ndprevious_to_submission_year_lateralentry: 0,
+  ug3_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug3_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug3_previous_to_submission_year_supernumeraryseats: 0,
+  ug3_previous_to_submission_year_lateralentry: 0,
+  ug3_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug3_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug3_latest_submission_year_supernumeraryseats: 0,
+  ug3_latest_submission_year_lateralentry: 0,
+  ug3_latest_submission_year_selected_for_higherstudies: 0,
+  ug4_2ndprevious_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  ug4_2ndprevious_to_submission_year_lateralentry: 0,
+  ug4_2ndprevious_to_submission_year_selected_for_higherstudies: 0,
+  ug4_previous_to_submission_year_firstyears_sanctionedintake: 0,
+  ug4_previous_to_submission_year_supernumeraryseats: 0,
+  ug4_previous_to_submission_year_lateralentry: 0,
+  ug4_previous_to_submission_year_selected_for_higherstudies: 0,
+  ug4_latest_submission_year_firstyears_sanctionedintake: 0,
+  ug4_latest_submission_year_supernumeraryseats: 0,
+  ug4_latest_submission_year_lateralentry: 0,
+  ug4_latest_submission_year_selected_for_higherstudies: 0,
+  pg2_previous_to_submission_year_firstyear: 0,
+  pg2_previous_to_submission_year_supernumeraryseats: 0,
+  pg2_previous_to_submission_year_higherstudies: 0,
+  pg2_latest_submission_year_firstyear: 0,
+  pg2_latest_submission_year_supernumeraryseats: 0,
+  pg2_latest_submission_year_higherstudies: 0,
+  pg3_2ndprevious_to_submission_year_firstyear: 0,
+  pg3_2ndprevious_to_submission_year_supernumeraryseats: 0,
+  pg3_2ndprevious_to_submission_year_lateralentry: 0,
+  pg3_2ndprevious_to_submission_year_higherstudies: 0,
+  pg3_previous_to_submission_year_firstyear: 0,
+  pg3_previous_to_submission_year_supernumeraryseats: 0,
+  pg3_previous_to_submission_year_lateralentry: 0,
+  pg3_previous_to_submission_year_higherstudies: 0,
+  pg3_latest_submission_year_firstyear: 0,
+  pg3_latest_submission_year_supernumeraryseats: 0,
+  pg3_latest_submission_year_lateralentry: 0,
+  pg3_latest_submission_year_higherstudies: 0,
+  pg5_previous_to_submission_year_firstyear: 0,
+  pg5_previous_to_submission_year_supernumeraryseats: 0,
+  pg5_previous_to_submission_year_higherstudies: 0,
+  pg5_latest_submission_year_firstyear: 0,
+  pg5_latest_submission_year_supernumeraryseats: 0,
+  pg5_latest_submission_year_higherstudies: 0,
+  phd_totalstudents: 0,
+  phd_fulltime: 0,
+  phd_parttime: 0
+}
+📥 Received Login Request: { username: 'admin' }
+✅ Login successful for user: admin
+👤 User session found: { name: 'admin', role: 'admin' }
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  write to custom object with { processEnv: myObject }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🛡️ auth for agents: https://vestauth.com
+🚀 Server running on http://localhost:3001
+✅ Connected to PostgreSQL database
+✅ Table 'nirf_form_data' ensured to exist.
+✅ Table 'auth' ensured to exist.
+[dotenv@17.3.1] injecting env (8) from .env -- tip: ⚙️  load multiple .env files with { path: ['.env.local', '.env'] }
+🚀 Server running on http://localhost:3001
+[dotenv@17.3.1] injecting env (8) from .env -- tip: 🔐 prevent building .env in docker: https://dotenvx.com/prebuild
+🚀 Server running on http://localhost:3001
